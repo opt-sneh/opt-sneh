@@ -8,6 +8,8 @@ Software Development Engineer at **[Optmyzr](https://www.optmyzr.com)**, buildin
 
 <div align="center">
 
+<img src="./assets/card.svg" alt="Snehasish Mandal - profile card" width="100%">
+
 <img src="./assets/stack.svg" alt="Tech stack: React, Next.js, TypeScript, JavaScript, Tailwind CSS, C#, .NET, Python, Java, Node.js, Arch Linux, Windows, Linux, Git, GitHub" width="100%">
 
 </div>

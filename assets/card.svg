@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" role="img" aria-label="Profile card">
+<style>text { white-space: pre; }</style>
+<rect width="860" height="236" rx="8" fill="#FFFFFE"/>
+<rect x="0.5" y="0.5" width="859" height="235" rx="7.5" fill="none" stroke="#D5E7E8"/>
+<circle cx="138" cy="118.0" r="72" fill="#E6F5F6"/>
+<circle cx="138" cy="118.0" r="88" fill="none" stroke="#D5E7E8"/>
+<path transform="translate(138 118.0)" fill="#05747A" d="M0 -44C7.92 -7.92 7.92 -7.92 44 0C7.92 7.92 7.92 7.92 0 44C-7.92 7.92 -7.92 7.92 -44 0C-7.92 -7.92 -7.92 -7.92 0 -44Z"/>
+<path transform="translate(172 82.0)" fill="#7FDE06" d="M0 -12C2.16 -2.16 2.16 -2.16 12 0C2.16 2.16 2.16 2.16 0 12C-2.16 2.16 -2.16 2.16 -12 0C-2.16 -2.16 -2.16 -2.16 0 -12Z"/>
+<text x="250" y="40" font-size="12"><tspan fill="#05747A" font-weight="700">snehasish@optmyzr</tspan><tspan fill="#2D3A48">:~$ </tspan><tspan fill="#069BA2">neofetch</tspan></text>
+<line x1="250" y1="46" x2="820" y2="46" stroke="#D5E7E8"/>
+<text x="250" y="72" font-size="13"><tspan fill="#05747A" font-weight="700">Role</tspan><tspan fill="#2D3A48">: </tspan><tspan fill="#B2E0E2">.........................</tspan><tspan fill="#2D3A48"> Software Development Engineer</tspan></text>
+<text x="250" y="93" font-size="13"><tspan fill="#05747A" font-weight="700">Company</tspan><tspan fill="#2D3A48">: </tspan><tspan fill="#B2E0E2">......................</tspan><tspan fill="#2D3A48"> Optmyzr</tspan></text>
+<text x="250" y="114" font-size="13"><tspan fill="#05747A" font-weight="700">Location</tspan><tspan fill="#2D3A48">: </tspan><tspan fill="#B2E0E2">.....................</tspan><tspan fill="#2D3A48"> Hyderabad, India</tspan></text>
+<text x="250" y="135" font-size="13"><tspan fill="#05747A" font-weight="700">Stack</tspan><tspan fill="#2D3A48">: </tspan><tspan fill="#B2E0E2">........................</tspan><tspan fill="#2D3A48"> C#/.NET · React · TypeScript</tspan></text>
+<text x="250" y="156" font-size="13"><tspan fill="#05747A" font-weight="700">Tools</tspan><tspan fill="#2D3A48">: </tspan><tspan fill="#B2E0E2">........................</tspan><tspan fill="#2D3A48"> Git · GitHub Actions · PowerShell</tspan></text>
+<text x="250" y="177" font-size="13"><tspan fill="#05747A" font-weight="700">Web</tspan><tspan fill="#2D3A48">: </tspan><tspan fill="#B2E0E2">..........................</tspan><tspan fill="#2D3A48"> optmyzr.com</tspan></text>
+<text x="250" y="206" font-size="13" fill="#B2E0E2">.</text>
+<rect x="252" y="212" width="26" height="12" fill="#069BA2"/>
+<rect x="278" y="212" width="26" height="12" fill="#05747A"/>
+<rect x="304" y="212" width="26" height="12" fill="#023639"/>
+<rect x="330" y="212" width="26" height="12" fill="#7FDE06"/>
+<rect x="356" y="212" width="26" height="12" fill="#2D3A48"/>
+<rect x="382" y="212" width="26" height="12" fill="#66B8B4"/>
+<rect x="408" y="212" width="26" height="12" fill="#B2E0E2"/>
+<rect x="434" y="212" width="26" height="12" fill="#E6F5F6"/>
+</svg>
