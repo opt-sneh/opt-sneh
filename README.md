@@ -1,27 +1,21 @@
 <div align="center">
 
-<picture>
-  <img src="./assets/banner.svg" alt="Snehasish Mandal - Software Development Engineer at Optmyzr" width="100%">
-</picture>
+<img src="./assets/banner.svg" alt="Snehasish Mandal - Software Development Engineer at Optmyzr" width="100%">
 
 </div>
 
-Software Development Engineer at **[Optmyzr](https://www.optmyzr.com)**, working on the PPC management platform from the database to the browser. Most of my day is C#/.NET services on one side and React + TypeScript on the other, with a fair share of internal tooling in between.
+Software Development Engineer at **[Optmyzr](https://www.optmyzr.com)**, building the PPC management platform end to end: C#/.NET services, React + TypeScript interfaces, and the internal tooling that keeps the team shipping.
 
-**What I work across**
+<div align="center">
 
-- **Product** - backend services and front-end features for the Optmyzr platform.
-- **AI** - AI-assisted workflows and agentic developer tooling.
-- **Craft** - scripts, pipelines and design-system work that keep the team shipping.
+<img src="./assets/stack.svg" alt="Tech stack: React, Next.js, TypeScript, JavaScript, Tailwind CSS, C#, .NET, Python, Java, Node.js, Arch Linux, Windows, Linux, Git, GitHub" width="100%">
 
-**Toolbox** · C# · .NET · TypeScript · React · PowerShell · GitHub Actions
+</div>
 
 **Elsewhere** · [Portfolio](https://snehonweb.tech) · [LinkedIn](https://www.linkedin.com/in/snehasishmandal-dev/) · [Personal GitHub](https://github.com/bewithsnehasish)
 
 <div align="center">
 
-<picture>
-  <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%">
-</picture>
+<img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%">
 
 </div>
