@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg?v=2" alt="Snehasish Mandal - Software Development Engineer at Optmyzr" width="100%">
+<img src="./assets/banner.svg?v=3" alt="Snehasish Mandal - Software Development Engineer at Optmyzr" width="100%">
 
 </div>
 
@@ -8,11 +8,11 @@ Software Development Engineer at **[Optmyzr](https://www.optmyzr.com)**, buildin
 
 <div align="center">
 
-<img src="./assets/card.svg?v=2" alt="Snehasish Mandal - profile card" width="100%">
+<img src="./assets/card.svg?v=3" alt="Snehasish Mandal - profile card" width="100%">
 
 <br>
 
-<img src="./assets/stack.svg?v=2" alt="Tech stack: React, Next.js, TypeScript, JavaScript, Tailwind CSS, C#, .NET, Python, Java, Node.js, Arch Linux, Windows, Linux, Git, GitHub" width="100%">
+<img src="./assets/stack.svg?v=3" alt="Tech stack: React, Next.js, TypeScript, JavaScript, Tailwind CSS, C#, .NET, Python, Java, Node.js, Arch Linux, Windows, Linux, Git, GitHub" width="100%">
 
 </div>
 
@@ -22,6 +22,6 @@ Software Development Engineer at **[Optmyzr](https://www.optmyzr.com)**, buildin
 
 <div align="center">
 
-<img src="./assets/footer.svg?v=2" alt="Thanks for stopping by" width="100%">
+<img src="./assets/footer.svg?v=3" alt="Thanks for stopping by" width="100%">
 
 </div>
