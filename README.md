@@ -12,6 +12,8 @@ Software Development Engineer at **[Optmyzr](https://www.optmyzr.com)**, buildin
 
 </div>
 
+<br>
+
 **Elsewhere** · [Portfolio](https://snehonweb.tech) · [LinkedIn](https://www.linkedin.com/in/snehasishmandal-dev/) · [Personal GitHub](https://github.com/bewithsnehasish)
 
 <div align="center">
